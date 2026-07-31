@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria | Vau de Jaboc</title>
+  <meta name="description" content="Vau de Jaboc — Um refúgio rústico-chique em Xerém, Duque de Caxias. Casamentos, XV anos e eventos inesquecíveis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar solid" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Vau de <span>Jaboc</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="galeria.html" class="active">Galeria</a></li><li><a href="eventos.html">Eventos</a></li><li><a href="contato.html">Contato</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <h1>Galeria</h1>
+      <p>Momentos que inspiram</p>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Viva cada detalhe</span>
+        <h2>Um cenário que conquista</h2>
+        <p>Cada canto do Vau de Jaboc foi pensado para emocionar. Veja com os próprios olhos o lugar onde sonhos ganham forma.</p>
+      </div>
+
+      <div class="gallery-showcase">
+        <article class="gallery-card" onclick="openLightbox('images/hero-outdoor.jpg')">
+          <div class="gallery-card-img">
+            <img src="images/hero-outdoor.jpg" alt="Área externa com mesas e luzes ao entardecer">
+          </div>
+          <div class="gallery-card-body">
+            <h3>Área externa ao entardecer</h3>
+            <p>Mesas longas, luzes suspensas e o verde da natureza criando o cenário perfeito para o seu “sim”. Um ambiente que parece saído de um filme.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card" onclick="openLightbox('images/interior-hall.jpg')">
+          <div class="gallery-card-img">
+            <img src="images/interior-hall.jpg" alt="Salão principal com vigas de madeira e mesas elegantes">
+          </div>
+          <div class="gallery-card-body">
+            <h3>O salão principal</h3>
+            <p>Vigas de madeira, luz natural e mesas impecavelmente arrumadas. Um espaço amplo e aconchegante, pronto para receber convidados e emoções.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card" onclick="openLightbox('images/table-decor.jpg')">
+          <div class="gallery-card-img">
+            <img src="images/table-decor.jpg" alt="Decoração de mesa com flores brancas e velas">
+          </div>
+          <div class="gallery-card-body">
+            <h3>Detalhes que encantam</h3>
+            <p>Arranjos florais, velas douradas e toalhas em linho. Cada mesa conta uma história de cuidado e sofisticação — o tipo de detalhe que seus convidados nunca esquecem.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card" onclick="openLightbox('images/night-lights.jpg')">
+          <div class="gallery-card-img">
+            <img src="images/night-lights.jpg" alt="Pista de dança iluminada à noite entre as árvores">
+          </div>
+          <div class="gallery-card-body">
+            <h3>Noite mágica sob as árvores</h3>
+            <p>Quando o sol se põe, as luzes acendem e o Vau de Jaboc se transforma. Uma pista envolvida pela natureza, feita para dançar até o amanhecer.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-cta">
+        <p>Imaginou seu evento aqui?</p>
+        <a href="https://wa.me/5521975202508?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20no%20Vau%20de%20Jaboc." class="btn btn-primary" target="_blank" rel="noopener">Agende uma visita pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Fechar">&times;</button>
+    <img src="" alt="Foto ampliada" id="lightboxImg">
+  </div>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Vau de <span>Jaboc</span></a>
+          <p>Um refúgio rústico-chique onde a natureza se transforma em cenário e cada evento se torna um instante eterno.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+                <div class="footer-links">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/vaudejaboc/" target="_blank" rel="noopener">Instagram @vaudejaboc</a></li>
+            <li><a href="https://wa.me/5521975202508?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20visita%20no%20Vau%20de%20Jaboc." target="_blank" rel="noopener">WhatsApp (21) 97520-2508</a></li>
+            <li>Xerém — Duque de Caxias/RJ</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Vau de Jaboc. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
